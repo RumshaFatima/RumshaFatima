@@ -21,7 +21,7 @@ A relay of AI agents that takes outbound from lead list to report, with approval
 - **Outreach Analyst** reports on the funnel
 
 **My role:** creator<br>
-**Code:** private
+**Code and demo video:** https://github.com/RumshaFatima/ai-outreach-agents
 
 ### Market Intelligence Platform
 A web app that turns market and hiring signals into qualified, enriched leads inside GoHighLevel.
