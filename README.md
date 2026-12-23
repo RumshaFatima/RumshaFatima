@@ -1,10 +1,8 @@
-# Hi, I'm Rumsha Fatima
-
-**Director of Communications & Marketing Systems at [RepStack](https://repstack.co)**
+# Director Marketing, RepStack | Inc. 5000
 
 I build marketing systems that run on AI, automation and GoHighLevel. Six years in MarTech and RevOps. MS in Computational Sciences & Engineering, NUST Islamabad.
 
-## Selected work
+## Projects at RepStack
 
 ### AI Agency Playbooks
 An AI skill that interviews an agency owner, then builds their messaging, funnel, brand guide, ads, email and GoHighLevel setup.
