@@ -29,6 +29,16 @@ A website assistant called Sara. She answers visitor questions by chat or voice,
 | **See it** | [Voice demo](demos/voice-agent-demo.mp4), recorded on a test site with made-up details |
 | **Code** | Private, owned by RepStack |
 
+### Staffing Audit 2027 Ad Campaign
+A Meta ad campaign made with Claude: one video with three hooks, three static ads, and a prompt for building your own version.
+
+| | |
+|---|---|
+| **My role** | Campaign and creative |
+| **Tech stack** | Claude, landing page with sign-up form, Meta Pixel, GoHighLevel workflows |
+| **Tools** | Meta Ads Manager, GoHighLevel, Apollo, Clay, Perplexity, Firecrawl, Slack |
+| **See it** | [Videos, ads and explainer](https://github.com/RumshaFatima/staffing-audit-2027-campaign) |
+
 ### AI Agency Playbooks
 An AI skill that interviews an agency owner, then builds their messaging, funnel, brand guide, ads, email and GoHighLevel setup. It holds 31 playbooks, a 30-Day Launch mode and a Campaign Audit Log.
 
