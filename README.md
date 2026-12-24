@@ -11,33 +11,38 @@ A relay of four AI agents that takes outbound from lead list to report, with app
 - **CRM Manager** runs the GoHighLevel pipeline
 - **Outreach Analyst** reports on the funnel
 
+https://github.com/user-attachments/assets/19c32fc8-88cf-45e1-be3e-800a4f3bce59
+
 | | |
 |---|---|
 | **My role** | Creator |
 | **Tech stack** | Claude skills, MCP connectors, Python, Supabase |
 | **Tools** | Apollo, Clay, Upwork, JobSpy, Instantly, GoHighLevel, Slack, Google Sheets |
-| **See it** | [Skills and demo video](https://github.com/RumshaFatima/ai-outreach-agents) |
+| **See it** | [Skills, demo and 14 workflow diagrams](https://github.com/RumshaFatima/ai-outreach-agents) |
 
-### Chat and Voice Agent
-A website assistant called Sara. She answers visitor questions by chat or voice, checks the calendar, books calls and logs leads in GoHighLevel. In development.
+### AI Chat and Voice Agent
+"Sara", a website assistant that answers questions, books calls and hands over to a person, by text or voice.
+
+https://github.com/user-attachments/assets/868262bc-d453-4643-abd9-1228869495ab
 
 | | |
 |---|---|
 | **My role** | Project lead and manager. Built together with Raeed Kashif and Aqsa |
-| **Tech stack** | React, TypeScript, Vite, Tailwind CSS, FastAPI, Python, Supabase Postgres with pgvector |
-| **Tools** | Google Gemini, GoHighLevel API, Cloudflare Turnstile, Sentry |
-| **See it** | [Voice demo](demos/voice-agent-demo.mp4), recorded on a test site with made-up details |
-| **Code** | Private, owned by RepStack |
+| **Tech stack** | Python, FastAPI, React, TypeScript, Vite, Supabase, PostgreSQL, pgvector |
+| **Tools** | Gemini API, Gemini Live, GoHighLevel API, Cloudflare Turnstile, Lovable, Sentry |
+| **Code** | [Setup guide and starter backend](https://github.com/RumshaFatima/ai-chat-voice-agent). The production code stays private |
 
-### Staffing Audit 2027 Ad Campaign
-A Meta ad campaign made with Claude: one video with three hooks, three static ads, and a prompt for building your own version.
+### Meta Ad Campaign: Claude Setup
+A Claude skill for running a Meta campaign end to end: creatives, building it through the Meta Ads connector, and the GoHighLevel workflows behind it. Shown with the live Staffing Audit 2027 campaign.
+
+https://github.com/user-attachments/assets/67a252b0-b760-48a3-95d1-1a9ff800dc58
 
 | | |
 |---|---|
-| **My role** | Campaign and creative |
-| **Tech stack** | Claude, landing page with sign-up form, Meta Pixel, GoHighLevel workflows |
+| **My role** | Campaign, creative and automation |
+| **Tech stack** | Claude skill, Meta Ads connector (MCP), landing page with form, Meta Pixel, GoHighLevel workflows |
 | **Tools** | Meta Ads Manager, GoHighLevel, Apollo, Clay, Perplexity, Firecrawl, Slack |
-| **See it** | [Videos, ads and explainer](https://github.com/RumshaFatima/staffing-audit-2027-campaign) |
+| **See it** | [Skill, ads, videos and workflow diagrams](https://github.com/RumshaFatima/meta-ad-campaign-claude-setup) |
 
 ### AI Agency Playbooks
 An AI skill that interviews an agency owner, then builds their messaging, funnel, brand guide, ads, email and GoHighLevel setup. It holds 31 playbooks, a 30-Day Launch mode and a Campaign Audit Log.
