@@ -13,6 +13,10 @@ A relay of four AI agents that takes outbound from lead list to report, with app
 
 https://github.com/user-attachments/assets/19c32fc8-88cf-45e1-be3e-800a4f3bce59
 
+**The GoHighLevel setup behind it**
+
+https://github.com/user-attachments/assets/492df408-40f9-4992-8d9a-90a946476e38
+
 | | |
 |---|---|
 | **My role** | Creator |
@@ -35,7 +39,7 @@ https://github.com/user-attachments/assets/868262bc-d453-4643-abd9-1228869495ab
 ### Meta Ad Campaign: Claude Setup
 A Claude skill for running a Meta campaign end to end: creatives, building it through the Meta Ads connector, and the GoHighLevel workflows behind it. Shown with the live Staffing Audit 2027 campaign.
 
-https://github.com/user-attachments/assets/67a252b0-b760-48a3-95d1-1a9ff800dc58
+https://github.com/user-attachments/assets/40202480-1890-44da-85eb-a2743039d594
 
 | | |
 |---|---|
